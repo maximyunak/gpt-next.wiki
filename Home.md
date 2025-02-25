@@ -15,6 +15,9 @@
 
 ### [next-intl (i18n)](https://next-intl.dev/docs/usage/messages)
 
+## Дизайн
+
+[Figma](https://www.figma.com/design/HPOwJOVDEf0Yf59UREvJpi/Brainwave-AI-UI-Kit-%D0%81%D0%AF%D0%AA%D0%90-(Copy)?node-id=7-3&p=f&t=rHvDyZK7XSHsa256-0)
 
 ## Api
 
