@@ -19,3 +19,8 @@
 
 ### [next-intl (i18n)](https://next-intl.dev/docs/usage/messages)
 Документация по next-intl — библиотеке для интернационализации (i18n) в Next.js.
+
+
+## Api
+
+### BaseUrl -
