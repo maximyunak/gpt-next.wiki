@@ -3,7 +3,6 @@
 ## Основные библиотеки
 
 ### [Next.js](https://nextjs.org/docs)
-Документация по Next.js — фреймворку для создания React-приложений с поддержкой SSR, SSG и API-роутов.
 
 ### [Hero (Next) UI](https://www.heroui.com/docs/guide/introduction)
 
